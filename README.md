@@ -26,6 +26,10 @@ python -B .\pukey_mcp\pukey_mcp.py --check
 
 第二条命令需要游戏正在运行。
 
+## 贡献者
+
+感谢 [Codex](https://github.com/codex) 协助整理源码、验证插件并发布 v1.0.4。
+
 ## 许可证
 
 插件源码采用 [MIT 许可证](LICENSE)。
