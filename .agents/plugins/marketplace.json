@@ -1,0 +1,12 @@
+{
+  "name": "pukey-local",
+  "interface": {"displayName": "酒鬼女神的酒诡 · 本机"},
+  "plugins": [
+    {
+      "name": "pukey-goddess",
+      "source": {"source": "local", "path": "./pukey_mcp"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Productivity"
+    }
+  ]
+}

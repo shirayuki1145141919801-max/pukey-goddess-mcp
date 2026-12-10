@@ -1,0 +1,13 @@
+{
+  "name": "pukey-goddess",
+  "version": "1.0.4",
+  "description": "Play the Windows Steam game through text in local Work chats.",
+  "requires_local_executor": true,
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "酒鬼女神的酒诡",
+    "shortDescription": "在本机 Work 中读实况、选杯、出牌和探索",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"]
+  }
+}

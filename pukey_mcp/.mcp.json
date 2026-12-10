@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "pukey-goddess": {
+      "command": "python.exe",
+      "args": ["-B", "./pukey_mcp.py"],
+      "cwd": "."
+    }
+  }
+}
