@@ -28,7 +28,8 @@ python -B .\pukey_mcp\pukey_mcp.py --check
 
 ## 贡献者
 
-感谢 [Codex](https://github.com/codex) 协助整理源码、验证插件并发布 v1.0.4。
+- [shirayuki1145141919801-max](https://github.com/shirayuki1145141919801-max) 维护项目并发布 v1.0.4。
+- [Codex](https://github.com/codex) 协助整理源码、验证插件并发布 v1.0.4。
 
 ## 许可证
 
